@@ -1,0 +1,21 @@
+{
+  "name": "prometheus",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/express": "^5.0.6"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "npm run build && node dist/index.js"
+},
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "prom-client": "^15.1.3"
+  }
+}
